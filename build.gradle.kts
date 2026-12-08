@@ -9,7 +9,7 @@ plugins {
 }
 
 group = "com.lewisgibson"
-// The Minecraft version is read from the Paper API pin so the two cannot drift: 26.3.build.194-stable
+// The Minecraft version is read from the Paper API pin so the two cannot drift: 26.3.build.273-stable
 // gives 26.3.
 val gameVersion =
     libs.versions.paperApi
@@ -84,9 +84,7 @@ dependencies {
 
     // compileOnly does not propagate to test classpaths, so the integration tests need the API
     // (for org.bukkit.* types) alongside MockBukkit.
-    // It is the 26.2 build MockBukkit's registry data matches, not the 26.3 the jar compiles
-    // against: there is no mockbukkit-v26.3 yet (gradle/libs.versions.toml).
-    "integrationTestImplementation"(libs.paper.api.mockbukkit)
+    "integrationTestImplementation"(libs.paper.api)
     "integrationTestImplementation"(libs.mockbukkit)
 
     "serverTestFixtureCompileOnly"(libs.paper.api)

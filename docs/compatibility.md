@@ -4,7 +4,7 @@ Use Java 25, which Minecraft 26.x already requires.
 
 | Server                   | Supported | Notes                                                                                                             |
 | ------------------------ | :-------: | ----------------------------------------------------------------------------------------------------------------- |
-| Paper 26.3               |    ✅     | Built and tested against build 194                                                                                |
+| Paper 26.3               |    ✅     | Built and tested against build 273                                                                                |
 | Purpur 26.3              |    ✅     | Uses Paper's API. The same jar provides the same behaviour                                                        |
 | Folia 26.3               |    ✅     | All protections except `portal-arrivals`. Folia moves entities through portals without sending the required event |
 | Spigot or CraftBukkit    |    No     | They do not provide the Paper Adventure API used for player messages                                              |

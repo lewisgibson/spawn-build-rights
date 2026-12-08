@@ -2,15 +2,12 @@
 # Every version lives here so the build has a single source of truth.
 
 [versions]
-# Paper API for Minecraft 26.3, build 194 (the build the plugin is tested on). Paper changed its
-# artifact scheme at the 26.x boundary: it is "<mcver>.build.<n>-<channel>", not the old
+# Paper API for Minecraft 26.3, build 273, the newest stable on 2026-12-08. Paper's artifact
+# scheme since the 26.x boundary is "<mcver>.build.<n>-<channel>", not the old
 # "-R0.1-SNAPSHOT".
-paperApi = "26.2.build.135-stable"
-# The Paper API the MockBukkit integration tests run on: the newest 26.2 build, matching
-# mockbukkit-v26.2 (see the mockbukkit library below).
-paperApiMockBukkit = "26.2.build.135-stable"
+paperApi = "26.3.build.273-stable"
 junit = "6.1.3"
-mockbukkit = "4.117.0"
+mockbukkit = "4.134.0"
 assertj = "3.27.7"
 jacoco = "0.8.15"
 # 1.37.0 is newer but Spotless 8.10.4 (the newest) cannot drive it: every file fails with an
@@ -24,22 +21,19 @@ jmh = "1.37"
 # build writes these versions into plugin.yml `libraries:` and Paper downloads them.
 hikaricp = "7.1.0"
 postgresql = "42.7.15"
-mariadbJdbc = "3.5.10"
+mariadbJdbc = "4.0.0"
 # The SQLite driver Paper 26.3 ships, which is the one the plugin runs on (a plugin cannot load
 # its own copy over the server's). Compiled and tested against the same version.
 sqliteJdbc = "3.49.1.0"
 
 [libraries]
 paper-api = { module = "io.papermc.paper:paper-api", version.ref = "paperApi" }
-paper-api-mockbukkit = { module = "io.papermc.paper:paper-api", version.ref = "paperApiMockBukkit" }
 junit-bom = { module = "org.junit:junit-bom", version.ref = "junit" }
 junit-jupiter = { module = "org.junit.jupiter:junit-jupiter" }
 junit-platform-launcher = { module = "org.junit.platform:junit-platform-launcher" }
-# MockBukkit ships a version-locked artifact per Minecraft version: mockbukkit-v<mcver>.
-# There is no mockbukkit-v26.3 yet (upstream's upgrade/v26.3 branch is unreleased), and the
-# 26.2 one cannot load its registry data under the 26.3 API, so the integration tests run on
-# paper-api-mockbukkit, the 26.2 API it was built for. The real 26.3 is covered by serverTest.
-mockbukkit = { module = "org.mockbukkit.mockbukkit:mockbukkit-v26.2", version.ref = "mockbukkit" }
+# MockBukkit ships a version-locked artifact per Minecraft version: mockbukkit-v<mcver>, which
+# moves with paperApi when the Minecraft version does.
+mockbukkit = { module = "org.mockbukkit.mockbukkit:mockbukkit-v26.3", version.ref = "mockbukkit" }
 assertj-core = { module = "org.assertj:assertj-core", version.ref = "assertj" }
 sqlite-jdbc = { module = "org.xerial:sqlite-jdbc", version.ref = "sqliteJdbc" }
 postgresql = { module = "org.postgresql:postgresql", version.ref = "postgresql" }

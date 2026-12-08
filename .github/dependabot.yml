@@ -14,6 +14,12 @@ updates:
           # version is a deliberate change. New builds of the same version still come through.
           - dependency-name: io.papermc.paper:paper-api
             update-types: [version-update:semver-major, version-update:semver-minor]
+          # No build older than the pinned Minecraft version is ever offered. A second Paper API pin for 26.2
+          # once sat beside the 26.3 one, Dependabot read the two as one dependency and wrote a 26.2 build into
+          # both, which the update-types rule above does not catch. Raise the bound when the pin moves to a
+          # new Minecraft version.
+          - dependency-name: io.papermc.paper:paper-api
+            versions: ['< 26.3']
           # The SQLite driver is the one Paper ships, which is what the plugin runs on.
           - dependency-name: org.xerial:sqlite-jdbc
 
