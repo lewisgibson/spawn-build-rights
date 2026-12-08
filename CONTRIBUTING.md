@@ -52,4 +52,4 @@ Read [docs/architecture.md](docs/architecture.md) for the layer boundaries and [
 2. Add your change and its tests, then run `./gradlew build` and fix any failures. Also run `./gradlew serverTest` if you change the store, schema, `plugin.yml` libraries, drivers or behaviour that depends on the real server.
 3. Open a PR and complete the template. CI runs the build, server tests, lint and a security scan on every PR.
 
-Your contributions are licensed under the project's [GPL-3.0 licence](LICENSE).
+Your contributions are licensed under the project's [GPL-3.0-only licence](LICENSE).

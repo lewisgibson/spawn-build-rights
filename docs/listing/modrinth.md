@@ -15,7 +15,7 @@ The description's images use raw repository URLs, which load once the repository
 | Categories   | Management, Utility; Game Mechanics as an additional category                           |
 | Loaders      | Paper, Purpur, Folia, set per version by the release workflow                           |
 | Environment  | Server-side only                                                                        |
-| License      | GPL-3.0                                                                                 |
+| License      | GPL-3.0-only                                                                            |
 | Source code  | https://github.com/lewisgibson/spawn-build-rights                                       |
 | Issues       | https://github.com/lewisgibson/spawn-build-rights/issues                                |
 | Wiki         | https://github.com/lewisgibson/spawn-build-rights/tree/main/docs                        |

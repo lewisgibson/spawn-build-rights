@@ -1,7 +1,7 @@
 <img src="docs/images/banner.png" alt="SpawnBuildRights" width="100%">
 
 <p align="center">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-GPL--3.0-blue.svg" alt="GPL-3.0 licence"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-GPL--3.0--only-blue.svg" alt="GPL-3.0-only licence"></a>
   <a href="https://github.com/lewisgibson/spawn-build-rights/releases/latest"><img src="https://img.shields.io/github/v/release/lewisgibson/spawn-build-rights?sort=semver" alt="Latest release"></a>
   <img src="https://img.shields.io/badge/Minecraft-26.3-62b47a" alt="Minecraft 26.3">
   <img src="https://img.shields.io/badge/Server-Paper%20%7C%20Purpur%20%7C%20Folia-dbb37a" alt="Paper, Purpur and Folia">
@@ -150,4 +150,4 @@ Contributions are welcome. [CONTRIBUTING.md](CONTRIBUTING.md) explains how to bu
 
 ## License
 
-GPL-3.0, see [LICENSE](LICENSE). The jar contains only the plugin's own code; see [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt).
+GPL-3.0-only, see [LICENSE](LICENSE). The jar contains only the plugin's own code; see [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt).
