@@ -7,7 +7,7 @@
 # "-R0.1-SNAPSHOT".
 paperApi = "26.3.build.273-stable"
 junit = "6.1.3"
-mockbukkit = "4.134.0"
+mockbukkit = "4.134.1"
 assertj = "3.27.7"
 jacoco = "0.8.15"
 # 1.37.0 is newer but Spotless 8.10.4 (the newest) cannot drive it: every file fails with an
