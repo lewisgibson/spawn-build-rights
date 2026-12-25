@@ -14,7 +14,7 @@ jacoco = "0.8.15"
 # InvocationTargetException. Move with the next Spotless release.
 googleJavaFormat = "1.36.1"
 spotless = "8.12.0"
-runPaper = "3.1.0"
+runPaper = "3.2.0"
 jmhPlugin = "0.7.4"
 jmh = "1.37"
 # The connection pool and the drivers the PostgreSQL and MySQL stores use. Not bundled: the
